@@ -796,7 +796,7 @@ wheels = [
 [[package]]
 name = "project3"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "opencv-python-headless" },
     { name = "streamlit" },
