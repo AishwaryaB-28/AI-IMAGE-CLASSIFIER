@@ -1,0 +1,21 @@
+[project]
+name = "project3"
+version = "0.1.0"
+description = "AI Image Classifier web app built with Streamlit and MobileNetV2"
+readme = "README.md"
+authors = [
+    { name = "AisshwaryaB-28" }
+]
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "opencv-python>=5.1.0.95",
+    "streamlit>=1.68.0",
+    "tensorflow>=2.22.0",
+]
+
+[project.scripts]
+project3 = "project3:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
